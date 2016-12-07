@@ -1,6 +1,9 @@
 Team Navigation Meeting:
+
 Date: 7/12/2016
-In the meeting we search for more information about JXMaps. We went over the API of this service in order to ensure that it support our needs. Unfortunately, some problems arise…
+
+In the meeting we search for more information about JXMaps. 
+We went over the API of this service in order to ensure that it support our needs. Unfortunately, some problems arise…
 First of all, let's define our main problem (abstract, without all the fancy properties):
 Input: source location, destination location and list of street that are not accessible for disable people.
 Output: find the shortest path between the source and the destination without going through not accessible streets.
