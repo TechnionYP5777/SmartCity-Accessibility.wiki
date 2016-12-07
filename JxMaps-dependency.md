@@ -14,8 +14,8 @@ From the extracted zip enter the lib folder and copy all of the contents to `${p
 Note we are relying on version 1.2 currently.
 
 ## License
-While we are waiting to get a free academic license, everyone should get their own temporary one.
+We received an academic license from TeamDev valid until 25.8.2017.
 
-A 30-day license can be requested [here](https://www.teamdev.com/jxmaps#evaluate), choose an academic license as well.
+You can get the license [here](https://drive.google.com/drive/folders/0B84jaS6NdpVPS1I3eS12T0xHWHc?usp=sharing) (to get access send me your gmail address so I can share the file with you).
 
-Once you've signed up you will recieve a link in your mail with a download for a file called `license.jar`, download the file and put it under `${projectpath}/src/main/resources/` as well.  Note that it is required for the library to work.
+Download the file and put it under `${projectpath}/src/main/resources/` as well.  Note that it is required for the library to work.
