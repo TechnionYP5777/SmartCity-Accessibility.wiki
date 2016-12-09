@@ -1,5 +1,5 @@
 # The Diagram
-![](https://s30.postimg.org/betg5vn4h/Accessibility.png)
+![](https://s28.postimg.org/vl782qr2l/Accessibility_1.png)
 
 # Package Explanation
 ## Social Network
@@ -44,4 +44,15 @@ The queries of Seach. will be able to return coordinates upon activation, in acc
 ### SearchQueryResult
 how we represent the result of a query TBD
 
+## MapManagement
+
+### Location
+an interface for the results of locations, given by JxMaps.
+
+### Facility Location
+for locations of the facility type
+### Road Location
+for locations of the road type
+### Coordinate Location
+for locations of the coordinate type
 
