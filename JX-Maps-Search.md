@@ -1,6 +1,7 @@
 In JX-Maps there are some search options. 
 If you want to search certain place you can use one of the following:
 ### 1. Search specific place by it's address : 
+'''JAVA
     private void geocodePlace(String address) {
         // Getting the associated map object
         final Map map = getMap();
@@ -23,3 +24,4 @@ If you want to search certain place you can use one of the following:
             }
         });
     }
+'''JAVA
