@@ -25,6 +25,7 @@ If you want to search certain place you can use one of the following:
         });
     }
 ```
+The GeocoderResult contains a single geocoder result retrieved from the geocode server. A geocode request may return multiple result objects as seen above.
 
 ### 2. Searching place near specified location
 ```JAVA
@@ -66,3 +67,8 @@ If you want to search certain place you can use one of the following:
         });
 
 ```
+The PlaceResult Class defines information about a Place.
+
+## The use in JX-Maps Search in our peoject 
+In our project we'll use JX-Maps API in order to search for certain place (issue #17 ) 
+and to search places nearby a specified place (issue #30 ).
