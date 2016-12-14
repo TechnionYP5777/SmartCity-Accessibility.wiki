@@ -24,3 +24,4 @@ You can get the license [here](https://drive.google.com/drive/folders/0B84jaS6Nd
 Download the file and put it under `${projectpath}/libs/teamdev/license/1.0/license-1.0.jar` as well.  Note that it is required for the library to work.
 
 _(edit)_ if you are having maven dependency problems, right click the project->Maven->update project
+___(edit)___if you are still having problems, do the same thing but tick "Force Update of Snapshots/Releases"
