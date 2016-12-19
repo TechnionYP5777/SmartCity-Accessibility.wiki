@@ -15,7 +15,7 @@ Here is an explanation about the 3 classes inheriting from Location class :
 This class represents a street in our map.
 According to jxMaps examples of code it seems like the way to see a street is by using the LatLng of the start of the street. for example : 
 ```JAVA
-     // Setting the map center
+                    // Setting the map center
                     map.setCenter(new LatLng(51.500871, -0.1222632));
                     // Setting initial zoom value
                     map.setZoom(13.0);
@@ -37,9 +37,9 @@ According to jxMaps examples of code it seems like the way to see a street is by
 
 and as we can see, the initial position of the street view is given by LanLng coordinates : 
 ```JAVA
-     map.setCenter(new LatLng(51.500871, -0.1222632));
-// Setting initial position of the street view
-                    getPanorama().setPosition(map.getCenter());
+   map.setCenter(new LatLng(51.500871, -0.1222632));
+   // Setting initial position of the street view
+   getPanorama().setPosition(map.getCenter());
 ```
 
 Therefore, for the begining, we have a constructor of Street class accepting a LatLng coordinate. 
