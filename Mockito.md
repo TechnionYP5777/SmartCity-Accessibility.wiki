@@ -41,25 +41,25 @@ Not always.
 
 Mocking has a lot of pros:
 
-• Easy to use
+* Easy to use
 
-• We don’t have to bother ourselves with configuration if we don’t want to
+* We don’t have to bother ourselves with configuration if we don’t want to
 
-• We are truly unit testing. Our tests aren’t dependent on other classes
+* We are truly unit testing. Our tests aren’t dependent on other classes
 
-• Mocks let us design against an interface, rather than an interface
+* Mocks let us design against an interface, rather than an interface
 
 But it's not perfect either:
 
-• Mocks are still harder to use than real classes
+* Mocks are still harder to use than real classes
 
-• Mocks use reflection, so they are slower than Fakes or Stubs
+* Mocks use reflection, so they are slower than Fakes or Stubs
 
-• Naturally **white-box** testing
+* Naturally **white-box** testing
 
-  • We are deeply coupled with the class’s implementation
+   * We are deeply coupled with the class’s implementation
 
-  • Dependencies change => tests break => Brittle test
+   * Dependencies change => tests break => Brittle test
 
 
 ### So when should I use mocking?
