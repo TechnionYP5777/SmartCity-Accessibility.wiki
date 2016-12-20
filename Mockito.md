@@ -157,5 +157,7 @@ If during the testing of the action (**Remember** we are mocking `class B` so we
 
 # Credits:
 [This site](https://solidsoft.wordpress.com/2012/09/11/beyond-the-mockito-refcard-part-3-mockito-core-vs-mockito-all-in-mavengradle-based-projects/)
+
 Gal Lalouche's tutorial slides on [Software Design course](http://webcourse.cs.technion.ac.il/236700/Spring2016/ho_Tutorials.html)
+
 [Mockito's website](http://site.mockito.org/)
