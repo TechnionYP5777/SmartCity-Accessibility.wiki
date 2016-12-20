@@ -66,23 +66,23 @@ But it's not perfect either:
 
 You **should** mock when:
 
-• You don’t want to be tied down to a single implementation
+* You don’t want to be tied down to a single implementation
 
-• Using real objects is impossible or too expensive
+* Using real objects is impossible or too expensive
 
-• Due to I/O, networking, side effects, concurrency, etc (But you should consider using Fakes in those cases).
+* Due to I/O, networking, side effects, concurrency, etc (But you should consider using Fakes in those cases).
 
-• You don’t care about initializing collaborators
+* You don’t care about initializing collaborators
 
 You **don’t** want to mock:
 
-• Data structures
+* Data structures
 
-• For the sake of mocking; frameworks help, but mocking is still more complicated than using real objects
+* For the sake of mocking; frameworks help, but mocking is still more complicated than using real objects
 
 You **can’t mock** `final` classes, methods and primitives
 
-• You can use property-base testing to create random primitives and strings
+* You can use property-base testing to create random primitives and strings
 
 ***
 
