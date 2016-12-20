@@ -57,9 +57,9 @@ But it's not perfect either:
 
 • Naturally **white-box** testing
 
-   • We are deeply coupled with the class’s implementation
+  • We are deeply coupled with the class’s implementation
 
-   • Dependencies change => tests break => Brittle test
+  • Dependencies change => tests break => Brittle test
 
 
 ### So when should I use mocking?
