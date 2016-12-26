@@ -24,7 +24,7 @@ Important points from our meeting:
 
 -We are staying with JxMaps.
 
-- we are replacing the current implementation of the user-admin relation to be as mentioned by Arthur.  Arthur is going to implement it.
+-we are replacing the current implementation of the user-admin relation. A new issue was open about the new implementation.  Arthur is going to implement it.
 
 -JxMapsConvertor moves to GUI. It should get a map and draw on it the route. Right now a new map is created and the route is drawn above it. We want to receive a map and draw on the map we received. Also add callback. (Yael)
 
