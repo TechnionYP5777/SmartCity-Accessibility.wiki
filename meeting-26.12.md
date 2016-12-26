@@ -1,6 +1,6 @@
-Meeting summery
+**Meeting summery**
 
-Flow of presentation:
+**Flow of presentation:**
 
 1.	Client open the application a map is show. (Alex).
 
@@ -20,7 +20,7 @@ Flow of presentation:
 
 9.	Admin delete the review from stage 6.
 
-Important points from our meeting:
+**Important points from our meeting:**
 
 -We are staying with JxMaps.
 
