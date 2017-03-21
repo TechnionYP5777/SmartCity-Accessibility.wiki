@@ -29,3 +29,4 @@ The content should be as follow :
 ```
 
 Edit the username and password accordingly.
+Our default username and password can be found [here](https://drive.google.com/drive/folders/0B84jaS6NdpVPMFRhNGZKVDhacTA?usp=sharing).
