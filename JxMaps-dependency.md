@@ -8,6 +8,7 @@ We've moved to Artifactory!
 ### What is Artifactory
 
 Artifactory is an open source solution to package management.  With it we can safely store our external packages, such as JxMaps in a private location, while still being able to download them automatically using maven.
+In addition this will make updates to newer versions of JxMaps easier, as other than the initial setup described below, future update will be done through maven, automatically.
 
 ### How to access Artifactory
 
