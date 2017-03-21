@@ -3,25 +3,29 @@
 
 ## Download and install
 
-### Download
-Download can be found [here](https://drive.google.com/drive/folders/0B84jaS6NdpVPS1I3eS12T0xHWHc?usp=sharing).
+We've moved to Artifactory!
 
-You should download the entire `libs` directory.
+### What is Artifactory
 
+Artifactory is an open source solution to package management.  With it we can safely store out external packages, such as JxMaps in a private location, while still being able to download them automatically using maven.
 
-### Install
-Extract the content of the zip into `${projectpath}`.
+### How to access Artifactory
 
-Note you might already have a `libs` folder in the project folder, they should be merged.
+The only action required by the user is authentication.  Maven will download all packages automatically but in order to access our Artifactory server you need to provide a username and password key.
+To do so go to `C:\Users\<your_windows_user>\.m2` on windows or to `~\.m2` on linux.  
+Create the file `settings.xml` if it doesn't already exist.
 
-## License
-We received an academic license from TeamDev valid until 25.8.2017.
+The content should be as follow :
+```
+<settings>
+    <servers>
+        <server>
+            <id>internal</id>
+            <username>smartcityuser</username>
+            <password>--password-key-here--</password>
+        </server>
+    </servers>
+</settings>
+```
 
-The license is included in the download provided above, if you want to download the license itself keep reading.
-
-You can get the license [here](https://drive.google.com/drive/folders/0B84jaS6NdpVPS1I3eS12T0xHWHc?usp=sharing) (to get access send me your gmail address so I can share the file with you).
-
-Download the file and put it under `${projectpath}/libs/teamdev/license/1.0/license-1.0.jar` as well.  Note that it is required for the library to work.
-
-_(edit)_ if you are having maven dependency problems, right click the project->Maven->update project
-___(edit)___if you are still having problems, do the same thing but tick "Force Update of Snapshots/Releases"
+Edit the username and password accordingly.
