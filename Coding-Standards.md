@@ -55,3 +55,6 @@ Require human interaction
 Tippers used 
 - _insert_
 
+# Warnings 
+
+_ insert warning handeling _
