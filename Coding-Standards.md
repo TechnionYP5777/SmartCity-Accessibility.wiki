@@ -45,6 +45,11 @@ _Insert info_
 Testing multiple classes and their inteaction
 - [x] Run under Jenkins
 
+### Network Tests
+
+Require network connectivity, thus are generally longer than unit tests
+- [x] Run under Jenkins
+
 ### Manual Tests
 
 Require human interaction
