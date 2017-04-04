@@ -20,10 +20,14 @@ Finally, after work on the branch is done, the branch can be merged back into th
 ```
 git checkout master
 git pull
-git pull origin marys-feature
+git pull origin my-feature
 git push
 ```
-
+Another thing you might want to do is get the code from master branch (or any other branch) and put it into a feature branch (for example after you finished some work on a feature and merged it into the master, and you want to bring the feature branch up to date before continuing work on it).  This can be achieved using :
+```
+git checkout my-feature
+git rebase master
+```
 # Working with Jenkins
 
 > ... Under construction ... 
