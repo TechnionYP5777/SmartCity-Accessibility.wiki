@@ -5,7 +5,7 @@ We will track [issues on SonarQube](http://kapalex.ddns.net:9000/issues#resolved
 
 ## Code Smells
 
-_insert code smells we will cover_
+Code smells should be removed, set as a low priority task
 
 ## Bug
 
@@ -42,7 +42,7 @@ _Insert info_
 
 ### Integration tests 
 
-Testing multiple classes and their inteaction
+Testing multiple classes and their interaction
 - [x] Run under Jenkins
 
 ### Network Tests
@@ -55,11 +55,7 @@ Require network connectivity, thus are generally longer than unit tests
 Require human interaction
 - [ ] Run under Jenkins
 
-# Spartanizer
-
-Tippers used 
-- _insert_
-
 # Warnings 
 
-_ insert warning handeling _
+No warnings are to be entered in code within the repository.
+Warning that cannot be avoided should be suppressed with a thorough explanation in a comment next to the suppression as to why this warning should stay.
