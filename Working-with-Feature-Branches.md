@@ -30,4 +30,6 @@ git rebase master
 ```
 # Working with Jenkins
 
-> ... Under construction ... 
+The following methodology will be our way of working with Jenkins, it is not necessarily the only way.
+For each branch on github we will have a separate project in Jenkins.  Each such project will be run automatically upon push to the branch he is responsible for.
+Each such project will be configured to run the tests that are relevant to said branch.  This can be achieved using test categories - all tests for the feature can be marked under some category, which can be removed before merging to the master branch.
