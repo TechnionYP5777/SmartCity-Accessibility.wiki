@@ -1,4 +1,4 @@
-# Variable In Path:
+### Variable In Path:
 
 @RequestMapping(value="/method0")
 @ResponseBody
