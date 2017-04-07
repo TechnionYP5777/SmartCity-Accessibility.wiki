@@ -3,7 +3,7 @@
 
 ## Variable In Path:
 
-    @RequestMapping(value="/method7/{id}")
+   @RequestMapping(value="/method7/{id}")
    @ResponseBody
    public String method7(@PathVariable("id") int id){
 	return "method7 with id="+id;
