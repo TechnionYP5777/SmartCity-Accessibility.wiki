@@ -59,3 +59,4 @@ Require human interaction
 
 No warnings are to be entered in code within the repository.
 Warning that cannot be avoided should be suppressed with a thorough explanation in a comment next to the suppression as to why this warning should stay.
+Feature branches may include warning, but those warning need to be handled before merging to the master branch.
