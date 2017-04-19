@@ -1,6 +1,6 @@
 # helpful site:
 http://www.journaldev.com/3358/spring-requestmapping-requestparam-pathvariable-example
-
+https://ionicframework.com/docs/
 # Variable In Path:
     @RequestMapping(value="/method7/{id}")
     @ResponseBody
