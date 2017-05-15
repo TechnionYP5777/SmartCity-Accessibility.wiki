@@ -35,10 +35,6 @@ Should not include any gui elements, no database calls (if those are needed DI a
 Timeout for unit tests is 10 seconds
 - [x] Run under Jenkins
 
-### GUI Tests
-
-_Insert info_
-
 ### Integration tests 
 
 Testing multiple classes and their interaction
@@ -47,6 +43,11 @@ Testing multiple classes and their interaction
 ### Network Tests
 
 Require network connectivity, thus are generally longer than unit tests
+- [x] Run under Jenkins
+
+### Long Tests
+
+Have no time limit, and are just long
 - [x] Run under Jenkins
 
 ### Manual Tests
