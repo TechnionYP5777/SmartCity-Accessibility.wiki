@@ -4,7 +4,7 @@
 ### Install
 Install Node.js from [this link](https://nodejs.org/en/).
 
-After that you will need to install cordova and ionic using `npm install -g cordova ionic`.
+After that you will need to install cordova and ionic using `npm install -g cordova ionic@2.2.3`.
 
 Lastly, from the client directory run `npm install`
 
