@@ -15,8 +15,9 @@ On any environment you can run the client using the `ionic serve -p 80` from the
 
 ## Server
 
-From the server directory run 
-`mvn exec:java -Dexec.mainClass="smartcity.accessibility.services.Application"`.
+From the server directory run :
+
+`mvn exec:java -Dexec.mainClass="smartcity.accessibility.services.Application"`
 
 You can add the argument `-Dserver.port=8090` to specify a port, default is 8090.
 
