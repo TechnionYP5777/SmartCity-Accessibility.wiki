@@ -13,6 +13,8 @@ Install cordova and ionic using `npm install -g cordova ionic@2.2.3`.
 
 Then, from the client directory run `npm install`
 
+To enable android, run `cordova platform add android`
+
 ### Run
 On any environment you can run the client using the `ionic serve -p 80` from the client directory.
 This will run the client so you can connect to it from a web browser (recommended to connect from a mobile device)
