@@ -1,17 +1,23 @@
+# Requirements
+- Jdk 8
+- Maven command line
+- [npm](https://nodejs.org/en/)
+- Git 
+ 
 # Want to do it yourself?
 ## Client
 
 ### Install
-Install Node.js from [this link](https://nodejs.org/en/).
 
-After that you will need to install cordova and ionic using `npm install -g cordova ionic@2.2.3`.
+Install cordova and ionic using `npm install -g cordova ionic@2.2.3`.
 
-Lastly, from the client directory run `npm install`
+Then, from the client directory run `npm install`
 
 ### Run
-On a Linux environment the `client.sh` script will run the client.
-
 On any environment you can run the client using the `ionic serve -p 80` from the client directory.
+This will run the client so you can connect to it from a web browser (recommended to connect from a mobile device)
+
+To run the client on Android run `ionic cordova build android` and then `ionic cordova run android` (requries an android device with adb on connected to the pc)
 
 ## Server
 
