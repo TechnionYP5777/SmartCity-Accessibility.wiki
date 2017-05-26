@@ -4,6 +4,8 @@
 - [npm](https://nodejs.org/en/)
 - Git 
 - Android SDK (for creating apk)
+
+Follow instructions in [JxMaps dependency](https://github.com/TechnionYP5777/SmartCity-Accessibility/wiki/JxMaps-dependency) to sync maven dependencies with Artifactory.
  
 # Want to do it yourself?
 ## Client
@@ -20,7 +22,10 @@ To enable android, run `cordova platform add android`
 On any environment you can run the client using the `ionic serve -p 80` from the client directory.
 This will run the client so you can connect to it from a web browser (recommended to connect from a mobile device)
 
-To run the client on Android run `ionic build android` and then `ionic run android` (requries an android device with adb on connected to the pc)
+To run the client on Android run `ionic build android` and then `ionic run android` (requires an android device with ADB on connected to the PC)
+
+### Configure
+To edit the server the client is connecting to, edit constant `serverAddress` in file `client-side\src\pages\constants.ts`.
 
 ## Server
 
