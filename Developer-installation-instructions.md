@@ -3,6 +3,7 @@
 - Maven command line
 - [npm](https://nodejs.org/en/)
 - Git 
+- Android SDK (for creating apk)
  
 # Want to do it yourself?
 ## Client
