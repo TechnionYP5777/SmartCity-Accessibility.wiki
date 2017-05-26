@@ -35,8 +35,6 @@ From the server directory run :
 
 You can add the argument `-Dserver.port=8090` to specify a port, default is 8090.
 
-> Add here : How to edit client to use the server? 
-
 # Want to try ours?
 ## Client
 Visit http://kapalex.ddns.net
