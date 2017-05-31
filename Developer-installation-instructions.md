@@ -31,7 +31,7 @@ To edit the server the client is connecting to, edit constant `serverAddress` in
 
 From the server directory run :
 
-`mvn exec:java -Dexec.mainClass="smartcity.accessibility.services.Application"`
+`mvn clean install exec:java -Dexec.mainClass="smartcity.accessibility.services.Application"`
 
 You can add the argument `-Dserver.port=8090` to specify a port, default is 8090.
 
