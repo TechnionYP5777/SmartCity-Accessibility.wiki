@@ -1,4 +1,5 @@
 # Requirements
+- Clone the project
 - Jdk 8
 - Maven command line
 - [npm](https://nodejs.org/en/)
