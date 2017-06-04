@@ -22,7 +22,7 @@ Then, from the client side (`cd client-side`) directory run `npm install`
 To enable android, run `cordova platform add android`
 
 ### Run
-On any environment you can run the client using the `ionic serve -p 80` from the client directory.
+On any environment you can run the client using the `ionic serve -p 80` from the client directory. If the client doesn't open in browser in : http://localhost:8090/
 This will run the client so you can connect to it from a web browser (recommended to connect from a mobile device)
 
 To run the client on Android run `ionic build android` and then `ionic run android` (requires an android device with ADB on connected to the PC)
