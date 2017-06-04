@@ -15,6 +15,8 @@ Follow instructions in [JxMaps dependency](https://github.com/TechnionYP5777/Sma
 
 ### Install
 
+** Note : on linux machines you should use `sudo` to run all commands **
+
 Install cordova and ionic using `npm install -g cordova ionic@2.3`.
 
 Then, from the client side (`cd client-side`) directory run `npm install`
