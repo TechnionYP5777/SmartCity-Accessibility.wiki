@@ -17,7 +17,7 @@ Follow instructions in [JxMaps dependency](https://github.com/TechnionYP5777/Sma
 
 Install cordova and ionic using `npm install -g cordova ionic@2.2.3`.
 
-Then, from the client side (cd client-side) directory run `npm install`
+Then, from the client side (`cd client-side`) directory run `npm install`
 
 To enable android, run `cordova platform add android`
 
