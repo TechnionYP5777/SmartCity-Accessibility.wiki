@@ -6,9 +6,6 @@
 - Git 
 - Android SDK (for creating apk)
 
-> For presentation at 4.6.17, this is not needed.  Dependencies have been set to public in order to avoid having to authenticate everyone.
-
-Follow instructions in [JxMaps dependency](https://github.com/TechnionYP5777/SmartCity-Accessibility/wiki/JxMaps-dependency) to sync maven dependencies with Artifactory.
  
 # Want to do it yourself?
 ## Client
