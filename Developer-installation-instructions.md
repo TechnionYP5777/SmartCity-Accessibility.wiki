@@ -35,7 +35,7 @@ From the server directory run :
 
 `mvn clean install exec:java -Dexec.mainClass="smartcity.accessibility.services.Application"`
 
-You can add the argument `-Dserver.port=8090` to specify a port, default is 8090.
+You can add the argument `-Dserver.port=8080` to specify a port, default is 8080.
 
 # Want to try ours?
 ## Client
