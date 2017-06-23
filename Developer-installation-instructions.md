@@ -42,4 +42,4 @@ You can add the argument `-Dserver.port=8090` to specify a port, default is 8090
 Visit http://kapalex.ddns.net
 
 ## Server
-Visit http://kapalex.ddns.net:8090
+Visit https://smartcity-accessibility.herokuapp.com
