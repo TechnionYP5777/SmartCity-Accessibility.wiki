@@ -3,6 +3,7 @@
 - Jdk 8 (`apt-get install openjdk-8-jdk-headless`)
 - Maven command line (`apt-get install maven`)
 - [npm](https://nodejs.org/en/) (`apt-get install npm`)
+- [Node.JS](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
 - Git (`apt-get install git`)
 - Android SDK (for creating apk)
 
