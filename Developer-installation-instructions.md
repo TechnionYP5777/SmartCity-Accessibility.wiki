@@ -14,7 +14,7 @@
 
 ** Note : on linux machines you should use `sudo` to run all commands **
 
-Install cordova and ionic using `npm install -g cordova ionic@2.3`.
+Install cordova and ionic using `npm install -g cordova ionic@2.2.3`.
 
 Then, from the client side (`cd client-side`) directory run `npm install`
 
