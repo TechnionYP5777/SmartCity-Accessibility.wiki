@@ -27,7 +27,7 @@ This will run the client so you can connect to it from a web browser (recommende
 To run the client on Android run `ionic build android` and then `ionic run android` (requires an android device with ADB on connected to the PC, and need to enable debug mode on your device)
 
 ### Configure
-To edit the server the client is connecting to, edit constant `serverAddress` in file `client-side\src\pages\constants.ts`.
+To edit the server the client is connecting to, edit constant `serverAddress` in file `client-side\src\pages\constants.ts`. (default in git is localhost:8080)
 
 ## Server
 
