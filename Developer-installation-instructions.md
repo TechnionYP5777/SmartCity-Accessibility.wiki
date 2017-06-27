@@ -4,7 +4,7 @@
 - Maven command line (`apt-get install maven`)
 - Node.JS ([Linux](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions), [Windows](https://nodejs.org/en/))
 - Git (`apt-get install git`)
-- Android SDK (for creating apk)
+- Android SDK (for creating apk, ANDROID_HOME environment variable should be correctly set)
 
  
 # Want to do it yourself?
