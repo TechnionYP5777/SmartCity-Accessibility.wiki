@@ -12,13 +12,11 @@
 
 ### Install
 
-** Note : on linux machines you should use `sudo` to run all commands **
-
-Install cordova and ionic using `npm install -g cordova ionic@2.2.3`.
+Install cordova and ionic using `sudo npm install -g cordova ionic@2.2.3`.
 
 Then, from the client side (`cd client-side`) directory run `npm install`
 
-To enable android, run `cordova platform add android`
+To enable android, run `sudo cordova platform add android`
 
 ### Run
 On any environment you can run the client using the `ionic serve -p 80` from the client directory.
