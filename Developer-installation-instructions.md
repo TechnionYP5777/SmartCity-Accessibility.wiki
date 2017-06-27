@@ -24,7 +24,7 @@ If the client doesn't open in browser it can be found at : http://localhost:8100
 
 This will run the client so you can connect to it from a web browser (recommended to connect from a mobile device)
 
-To run the client on Android run `ionic build android` and then `ionic run android` (requires an android device with ADB on connected to the PC)
+To run the client on Android run `ionic build android` and then `ionic run android` (requires an android device with ADB on connected to the PC, and need to enable debug mode on your device)
 
 ### Configure
 To edit the server the client is connecting to, edit constant `serverAddress` in file `client-side\src\pages\constants.ts`.
