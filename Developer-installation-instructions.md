@@ -1,9 +1,9 @@
 # Requirements
-- Clone the project
-- Jdk 8
-- Maven command line
-- [npm](https://nodejs.org/en/)
-- Git 
+- Clone the project (`git clone https://github.com/TechnionYP5777/SmartCity-Accessibility.git`)
+- Jdk 8 (`apt-get install openjdk-8-jdk-headless`)
+- Maven command line (`apt-get install mvn`)
+- [npm](https://nodejs.org/en/) (`apt-get install npm`)
+- Git (`apt-get install git`)
 - Android SDK (for creating apk)
 
  
