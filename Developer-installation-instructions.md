@@ -21,6 +21,7 @@ To enable android, run `sudo cordova platform add android` (might only work afte
 ### Run
 On any environment you can run the client using the `ionic serve -p 80` from the client directory.
 If the client doesn't open in browser it can be found at : http://localhost:8100
+
 It'll be better to avoid Chrome(it'll work but might have minor problems)
 
 This will run the client so you can connect to it from a web browser (recommended to connect from a mobile device)
