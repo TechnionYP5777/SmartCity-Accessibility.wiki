@@ -18,7 +18,7 @@ All vulnerabilities will be set as high priority
 
 ## Minimum Coverage
 
-Passing coverage is 70%
+Passing coverage is 65% 
 
 ## Test categories
 
