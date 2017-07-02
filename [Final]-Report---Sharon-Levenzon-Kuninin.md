@@ -29,3 +29,5 @@ Some suggestions (no bugs as of right now):
 * Make the error messages prettier and have the same design as the other screens.
 * Put more information about the grading system (is 5 most accessible and 1 the least, or the other way around).
 * Add button to return map focus to the current location of the user.
+
+**To anyone reviewing this project** - most problems I have experienced (and were solved thanks to the support of the developers) were due to bad internet connectivity. Once I switched to a better wifi or went outside and used cellular internet, most (if not all) problems were fixed and the application became more reactive.
