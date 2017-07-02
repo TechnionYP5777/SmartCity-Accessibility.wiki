@@ -41,7 +41,7 @@ You can add the argument `-Dserver.port=8080` to specify a port, default is 8080
 
 # Want to try ours?
 ## Client
-Visit https://play.google.com/store/apps/details?id=com.ionicframework.mapapp537666
+Visit https://play.google.com/store/apps/details?id=smart.city.accessibility
 
 ## Server
 Visit https://smartcity-accessibility.herokuapp.com
