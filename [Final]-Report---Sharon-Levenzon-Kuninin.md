@@ -1,0 +1,31 @@
+# Installation
+
+A very minor issue but I think this should be added somewhere - at first I didn't know the project was an android application and tried cloning it and opening it with eclipse/IntelliJ instead. After understanding this is an android application, downloading it was very convenient (it is on the play store) and the installation finished without any problems.
+
+# Starting the Application
+
+The start activity is designed nicely and is very easy to use. All the buttons and controls are intuitive and work as intended. As was written in the google doc, trying to use navigation without being logged in shows an error. For this reason, I think it would be better to have the log in/sign up activity as the start up activity, and direct to the main activity after the user has logged in.
+
+# Signing up and Logging in
+
+I was expecting to have a bad experience signing up to the system, but was delightfuly surprised. Signing up was very intuitive and fast, and was instantly logged in. Logging out and in again worked as expected as well.
+
+# Finding a Route
+
+Very intuitive to use the map (dragging and zooming works as expected), clicking on the map brings the desired screen and the location is automatically detected, while displaying a street view of the selected location (might seem like minor features, but they improve the user experience).
+
+With a good wifi, the navigation process finishes quickly and displayes the suggested route. My only suggestion is to give more information regarding the grading system (is a grade of 5 the best and 1 the worst, or the other way around?).
+
+# yes
+
+to be continued
+
+# Overall
+
+A very intuitive and good looking design, all buttons are responsive and most actions finish instantly (with the exception of navigation when having a bad wifi signal, but this is to be expected).
+
+Some suggestions (no bugs as of right now):
+
+* Make the error messages prettier and have the same design as the other screens.
+* Put more information about the grading system (is 5 most accessible and 1 the least, or the other way around).
+* Add button to return map focus to the current location of the user.
