@@ -38,6 +38,10 @@ I think a must have feature is the ability to set the initial location as the cu
 
  Other than that, the search works as intended and displays all the found locations on the map.
 
+# Leaving Reviews
+
+Easy to do, the reviews stay and don't dissapear - works good.
+
 # Overall
 
 A very intuitive and good looking design, all buttons are responsive and most actions finish fast (with the exception of navigation when having a bad wifi signal, but this is to be expected).
