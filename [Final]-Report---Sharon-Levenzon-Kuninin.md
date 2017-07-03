@@ -16,9 +16,15 @@ Very intuitive to use the map (dragging and zooming works as expected), clicking
 
 With a good wifi, the navigation process finishes quickly and displayes the suggested route. My only suggestion is to give more information regarding the grading system (is a grade of 5 the best and 1 the worst, or the other way around?).
 
-# yes
+# Creating New Locations
 
-to be continued
+I think a more intuitive way to add new locations would be to have a "Add New Location" button directly when clicking on a location, instead of having to click on "Nearby Locations" and only then have the option to do it.
+
+Other than that, adding a new location is pretty simple and the user is automatically directed to the reviews page to add new reviews after adding a new location.
+
+# Advanced Searches
+
+I think a must have feature is the ability to set the initial location as the current user's location. Other than that, the search works as intended and displays all the found locations on the map.
 
 # Overall
 
