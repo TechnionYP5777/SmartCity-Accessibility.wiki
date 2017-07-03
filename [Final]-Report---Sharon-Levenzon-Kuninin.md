@@ -10,6 +10,8 @@ The start activity is designed nicely and is very easy to use. All the buttons a
 
 I was expecting to have a bad experience signing up to the system, but was delightfuly surprised. Signing up was very intuitive and fast, and was instantly logged in. Logging out and in again worked as expected as well.
 
+When closing the application and running it again, the application doesn't automatically re-log me in and I have to do it manually. I think it would be a better user experience if the user would stay logged in until explicitly logging out.
+
 # Finding a Route
 
 Very intuitive to use the map (dragging and zooming works as expected), clicking on the map brings the desired screen and the location is automatically detected, while displaying a street view of the selected location (might seem like minor features, but they improve the user experience).
