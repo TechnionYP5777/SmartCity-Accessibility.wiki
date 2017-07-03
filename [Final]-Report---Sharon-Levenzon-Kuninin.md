@@ -22,6 +22,8 @@ Something I really liked is the rotating circles that give the user the feel tha
 
 ![image](https://user-images.githubusercontent.com/22201290/27790452-1f8dcf1e-5ff9-11e7-9bad-d68630f65e72.png)
 
+I would suggest that if the calculation takes too long, it would stop and display a message asking to try again.
+
 # Creating New Locations
 
 I think a more intuitive way to add new locations would be to have a "Add New Location" button directly when clicking on a location, instead of having to click on "Nearby Locations" and only then have the option to do it.
