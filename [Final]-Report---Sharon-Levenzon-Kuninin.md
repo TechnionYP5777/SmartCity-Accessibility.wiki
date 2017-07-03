@@ -16,7 +16,11 @@ When closing the application and running it again, the application doesn't autom
 
 Very intuitive to use the map (dragging and zooming works as expected), clicking on the map brings the desired screen and the location is automatically detected, while displaying a street view of the selected location (might seem like minor features, but they improve the user experience).
 
-With a good wifi, the navigation process finishes quickly and displayes the suggested route. My only suggestion is to give more information regarding the grading system (is a grade of 5 the best and 1 the worst, or the other way around?).
+With a good wifi, the navigation process finishes quickly and displayes the suggested route. I think it would be nice to give more information regarding the grading system (is a grade of 5 the best and 1 the worst, or the other way around?).
+
+Something I really liked is the rotating circles that give the user the feel that something is being done in the background, instead of the application freezing until a route is found:
+
+![image](https://user-images.githubusercontent.com/22201290/27790452-1f8dcf1e-5ff9-11e7-9bad-d68630f65e72.png)
 
 # Creating New Locations
 
