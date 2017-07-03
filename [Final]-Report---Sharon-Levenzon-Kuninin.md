@@ -32,7 +32,11 @@ Other than that, adding a new location is pretty simple and the user is automati
 
 # Advanced Searches
 
-I think a must have feature is the ability to set the initial location as the current user's location. Other than that, the search works as intended and displays all the found locations on the map.
+I think a must have feature is the ability to set the initial location as the current user's location:
+
+![image](https://user-images.githubusercontent.com/22201290/27790654-1751ce3a-5ffa-11e7-9f46-5641bb5c0c60.png)
+
+ Other than that, the search works as intended and displays all the found locations on the map.
 
 # Overall
 
