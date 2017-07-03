@@ -9,3 +9,4 @@ When I tried to navigate inside the technion, I got an odd error message [#474](
 
 Advanced search is nice and worked well, but it was hard to start it centered around myself [#476](https://github.com/TechnionYP5777/SmartCity-Accessibility/issues/476).
 
+The map tends to get stuck in loading, both on wifi and on cellular network. On the second day, I got a `Loading Map; Please wait....` message for over half an hour. Existing issues only suggested changing the wifi I'm connected to, but while that worked on the first day, it did nothing on the second day
